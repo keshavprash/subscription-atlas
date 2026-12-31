@@ -1,0 +1,55 @@
+{
+  "slug": "subscription-atlas",
+  "title": "Subscription Atlas",
+  "desc": "See your subscriptions and estimate monthly spend.",
+  "color": "#6043a5",
+  "fields": [
+    [
+      "service",
+      "Service",
+      "text",
+      1
+    ],
+    [
+      "cost",
+      "Cost per payment",
+      "number",
+      1
+    ],
+    [
+      "cadence",
+      "Billing cadence",
+      "select:Monthly|Yearly",
+      1
+    ],
+    [
+      "renews",
+      "Next renewal",
+      "date",
+      1
+    ],
+    [
+      "category",
+      "Category",
+      "text",
+      0
+    ]
+  ],
+  "metrics": [
+    [
+      "Subscriptions",
+      "count",
+      ""
+    ],
+    [
+      "Monthly estimate",
+      "monthly",
+      "cost:cadence"
+    ],
+    [
+      "Renewing soon",
+      "soon",
+      "renews"
+    ]
+  ]
+}
